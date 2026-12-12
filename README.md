@@ -1,24 +1,19 @@
-# Portfolio Projects: Data Analyst Role - 3 End-to-End Projects
+# Data Analytics Projects
 
-**Goal**: Land a data analyst job by end of December 2026
-**Status**: ✅ All 3 projects complete with production-grade code and error handling
+Production-ready data analytics projects showcasing statistical analysis, time-series forecasting, and business intelligence.
 
 ## 📋 Project Overview
 
-This portfolio contains 3 complete, production-ready data analytics projects showcasing end-to-end data engineering, statistical analysis, machine learning, and visualization skills.
-
 | Project | Focus | Key Skills | Technologies |
 |---------|-------|-----------|--------------|
-| **Project 1** | A/B Testing | Statistics, Hypothesis Testing, Power Analysis | Python, SciPy, Streamlit |
-| **Project 2** | Forecasting | Time-Series, Inventory Optimization | ARIMA, SQL, Plotly |
-| **Project 3** | Churn Prediction | ML, RFM Segmentation, Cohort Analysis | XGBoost, scikit-learn, Streamlit |
+| **A/B Testing** | E-Commerce Experimentation | Statistics, Hypothesis Testing, Power Analysis | Python, SciPy, Streamlit |
+| **Forecasting** | Demand Forecasting & Inventory | Time-Series Analysis, Optimization | ARIMA, SQL, Plotly |
 
 ---
 
-## 🎯 Project 1: E-Commerce A/B Testing Dashboard
+## 🎯 E-Commerce A/B Testing Dashboard
 
-**Duration**: ~2 weeks  
-**Data**: Synthetic e-commerce A/B test data (50K records)
+**Data**: E-commerce A/B test data (50K records)
 
 ### What You'll Build
 - Statistical hypothesis testing (Chi-square, Welch's t-test)
@@ -50,9 +45,8 @@ Provides A/B testing framework ready to handle e-commerce experiments at scale.
 
 ---
 
-## 📊 Project 2: Sales Forecasting & Inventory Optimization
+## 📊 Sales Forecasting & Inventory Optimization
 
-**Duration**: ~2 weeks  
 **Data**: Multi-product time-series sales data (24 months, 5 products)
 
 ### What You'll Build
@@ -83,43 +77,6 @@ streamlit run app.py
 
 ### Business Value
 Reduces stockouts and excess inventory through data-driven forecasting.
-
----
-
-## 👥 Project 3: Customer Segmentation & Churn Analysis
-
-**Duration**: ~2 weeks  
-**Data**: Customer data with churn labels (5K customers)
-
-### What You'll Build
-- RFM segmentation (Recency, Frequency, Monetary)
-- Churn prediction with 3 ML models (Logistic, RF, XGBoost)
-- Cohort analysis by contract and service type
-- Interactive customer analysis dashboard
-- Model comparison and evaluation
-
-### Key Analyses
-- ✅ RFM customer segmentation
-- ✅ Churn probability prediction
-- ✅ Customer segment profiling
-- ✅ ROC-AUC and accuracy metrics
-- ✅ Cohort-based churn analysis
-
-### Error Handling
-- RFM calculation validation
-- Model training error catching
-- Feature engineering validation
-- Cohort grouping verification
-
-### Run It
-```bash
-cd project_3_churn
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-### Business Value
-Identifies at-risk customers for targeted retention campaigns.
 
 ---
 
@@ -187,49 +144,39 @@ Every project includes:
 
 ## 📊 Skills Showcase by Project
 
-### Project 1: Statistics & Testing
+### A/B Testing & Statistics
 - Hypothesis testing (Chi-square, t-tests)
 - Confidence intervals (Wilson score)
-- Power analysis
-- Effect size calculation
-- Statistical significance
+- Power analysis and effect sizing
+- Statistical significance testing
 
-### Project 2: Time-Series & Forecasting
+### Time-Series & Forecasting
 - ARIMA modeling
 - Trend and seasonality extraction
 - Inventory optimization
 - Demand forecasting
 - Model comparison (AIC/BIC)
 
-### Project 3: ML & Segmentation
-- Classification models (Logistic, RF, XGBoost)
-- RFM analysis
-- Cohort analysis
-- Feature engineering
-- Model evaluation
 
 ---
 
 ## 🚀 Setup & Usage
 
-### 1. Install All Dependencies
+### 1. Install Dependencies
 ```bash
-# Install each project's requirements
 pip install -r project_1_ab_testing/requirements.txt
 pip install -r project_2_forecasting/requirements.txt
-pip install -r project_3_churn/requirements.txt
 ```
 
-### 2. Run Individual Projects
+### 2. Run Projects
 ```bash
-# A/B Testing
-streamlit run project_1_ab_testing/app.py
+# A/B Testing Dashboard
+cd project_1_ab_testing
+streamlit run app.py
 
-# Forecasting
-streamlit run project_2_forecasting/app.py
-
-# Churn Analysis
-streamlit run project_3_churn/app.py
+# Forecasting & Inventory Optimization
+cd project_2_forecasting
+streamlit run app.py
 ```
 
 ### 3. Generate Error Reports
@@ -237,51 +184,17 @@ Error reports are automatically generated in `{project}/reports/error_analysis.j
 
 ---
 
-## 💡 Interview Talking Points
+## 📈 Key Metrics
 
-### For Each Project
-1. **Problem**: What business problem does this solve?
-2. **Data**: Where does the data come from? How did you validate it?
-3. **Analysis**: What statistical/ML techniques did you use?
-4. **Results**: What were the key findings?
-5. **Impact**: How would this be used in production?
-6. **Challenges**: What errors did you handle? How?
+### A/B Testing
+- Chi-square test p-values with significance thresholds
+- Conversion uplift quantification with confidence intervals
+- Statistical power analysis and sample sizing
 
-### For Each Project
-
-**Project 1 - A/B Testing**
-- "I built a statistical testing framework that correctly identifies uplift with 95% confidence"
-- "Implemented power analysis to determine required sample sizes"
-- "Handled edge cases like imbalanced conversion rates"
-
-**Project 2 - Forecasting**
-- "Built ARIMA models that forecast demand with configurable accuracy"
-- "Integrated inventory optimization to reduce stockouts"
-- "Compared multiple ARIMA orders using information criteria"
-
-**Project 3 - Churn**
-- "Segmented customers into RFM-based cohorts"
-- "Built 3 churn prediction models with ~85% ROC-AUC"
-- "Identified at-risk customer segments for targeted retention"
-
----
-
-## 📈 Expected Performance Metrics
-
-### Project 1
-- Chi-square test p-values: Clear significance separation
-- Conversion rates: 8% → 12% treatment effect (+50%)
-- Confidence intervals: 95% coverage
-
-### Project 2
-- RMSE: <15% of mean demand
-- MAPE: <20% forecast accuracy
-- Forecast horizon: 30 days with 95% CI
-
-### Project 3
-- Churn ROC-AUC: 0.80-0.85
-- Classification accuracy: 75-82%
-- Segment churn rates: 2-60% range
+### Forecasting
+- Forecast accuracy (RMSE, MAPE, MAE)
+- 30-day demand predictions with confidence bands
+- Inventory optimization recommendations
 
 ---
 
@@ -295,9 +208,8 @@ Each project has SQL schemas ready for PostgreSQL/Redshift:
 
 ### Real-Time Updates
 Data generation scripts support simulating real-time updates:
-- Project 1: New A/B test conversions
-- Project 2: Daily sales transactions
-- Project 3: Monthly customer activity
+- A/B Testing: New conversion events and test results
+- Forecasting: Daily sales transactions and inventory levels
 
 ### Error Handling in Production
 - Structured logging to log aggregation (ELK, CloudWatch)
@@ -330,25 +242,6 @@ Data generation scripts support simulating real-time updates:
 
 ---
 
-## 🎓 Learning Resources Used
-
-### Statistics
-- Hypothesis testing theory
-- Confidence interval methods
-- Power analysis calculations
-
-### Time-Series
-- ARIMA modeling concepts
-- Stationarity testing
-- Seasonal decomposition
-
-### Machine Learning
-- Classification algorithms
-- Feature engineering
-- Model evaluation metrics
-
----
-
 ## 📞 Support & Troubleshooting
 
 ### Common Issues
@@ -374,52 +267,29 @@ streamlit run app.py
 
 ---
 
-## 🎯 Next Steps
+## 🎯 Planned Enhancements
 
-### Immediate
-1. Run all 3 projects locally
-2. Understand the error handling architecture
-3. Examine the error reports
-4. Test with different data sizes
+### Data Integration
+- PostgreSQL/Redshift database integration
+- Real-time streaming data pipelines
+- Data quality monitoring and alerting
 
-### Short-term
-1. Connect to real Kaggle datasets
-2. Implement real-time data updates
-3. Add more statistical tests
-4. Expand model ensemble
+### Model Improvements
+- Bayesian methods for A/B testing
+- Advanced time-series models (Prophet, neural networks)
+- Ensemble and stacking methods
 
-### Production
-1. Database integration (PostgreSQL)
-2. API deployment (FastAPI/Flask)
-3. Scheduled job automation (Airflow)
-4. Monitoring and alerting setup
+### Production Deployment
+- FastAPI/Flask REST API endpoints
+- Containerization with Docker
+- CI/CD pipeline automation
+- Monitoring and observability setup
 
 ---
 
-## 📄 License & Attribution
+## 📄 Attribution
 
 All projects include comprehensive error handling and production-ready code.
 
-**Created**: November 2026  
-**Author**: Data Analyst (Ayesha Siddiqua)  
-**Email**: siddiquaayesha614@gmail.com
-
----
-
-## ✅ Checklist for Job Applications
-
-Use these projects to demonstrate:
-- [ ] Statistical analysis skills
-- [ ] Time-series forecasting expertise
-- [ ] Machine learning model building
-- [ ] SQL and data modeling
-- [ ] Python development proficiency
-- [ ] Error handling and debugging
-- [ ] Data visualization skills
-- [ ] Business problem solving
-- [ ] Production-ready code quality
-- [ ] Comprehensive documentation
-
----
-
-**Start with Project 1, master each incrementally, then showcase all 3 in interviews!**
+**Created**: 2026  
+**Author**: Ayesha Siddiqua
